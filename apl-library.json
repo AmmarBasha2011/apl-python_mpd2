@@ -1,20 +1,20 @@
 {
-  "name": "python_mpd2",
-  "package": "python-mpd2",
-  "version": "1.0.0",
-  "title": "مكتبة python_mpd2 — مكتبة mpd للغة APL للغة APL",
-  "description": "مكتبة mpd للغة APL. كلمات عربية للغة APL تلف حزمة mpd.",
-  "entry": "python_mpd2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-mpd2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_mpd2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_mpd2"
+ "name": "python_mpd2",
+ "package": "python-mpd2",
+ "version": "1.0.0",
+ "title": "مكتبة python_mpd2 للغة APL",
+ "description": "مكتبة mpd للغة APL. كلمات عربية للغة APL تلف حزمة mpd.",
+ "entry": "python_mpd2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-mpd2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_mpd2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_mpd2"
 }
